@@ -21,7 +21,6 @@
     <p><small>Open this link on the phone where MotoCare is installed.</small></p>
   </main>
   <script>
-    // Teruskan data dari Supabase (setelah tanda #) ke app
     var target = "motocare://auth-callback" + (location.hash || "");
     document.getElementById("open").href = target;
     setTimeout(function () { window.location.href = target; }, 300);
